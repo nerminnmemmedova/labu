@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aksesuar Dünyası</title>
+    <style>
+        /* Ümumi tənzimləmələr */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* Məhsul konteyneri */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* Məhsul kartı */
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 250px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Məhsul şəkli */
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Məhsul məlumatları */
+        .card h3 {
+            font-size: 18px;
+            color: #444;
+            margin: 15px 0 10px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 15px;
+        }
+
+        /* Düymə */
+        .buy-btn {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .buy-btn:hover {
+            background-color: #e67e22;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Yeni Aksesuar Kolleksiyası</h2>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=400" alt="Saat">
+            <h3>Klassik Qol Saatı</h3>
+            <div class="price">45.00 AZN</div>
+            <button class="buy-btn">Sifariş et</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=400" alt="Üzük">
+            <h3>Gümüş Üzük</h3>
+            <div class="price">25.00 AZN</div>
+            <button class="buy-btn">Sifariş et</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=400" alt="Qolbaq">
+            <h3>Dəri Qolbaq</h3>
+            <div class="price">15.00 AZN</div>
+            <button class="buy-btn">Sifariş et</button>
+        </div>
+    </div>
+
+</body>
+</html>
